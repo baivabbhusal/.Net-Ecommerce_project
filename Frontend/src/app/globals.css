@@ -1,0 +1,55 @@
+@import 'tailwindcss';
+
+@layer base {
+  :root {
+    /* Storefront & Admin Unified Brand (Emerald) */
+    --color-brand: #059669;
+    --color-brand-light: #d1fae5;
+    --color-brand-dark: #065f46;
+  }
+
+  * {
+    border-color: var(--border, #e4e4e7);
+  }
+  ::selection {
+    background-color: #059669;
+    color: #ffffff;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #059669;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #27272a;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #10b981;
+}
+
+/* Admin scrollbar hover */
+[data-theme='admin'] ::-webkit-scrollbar-thumb:hover {
+  background: #059669;
+}
+
+[data-theme='admin'].dark ::-webkit-scrollbar-thumb:hover {
+  background: #10b981;
+}
+
